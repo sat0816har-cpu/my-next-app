@@ -1,4 +1,6 @@
 import prisma from "../../../lib/prisma";
+
+export const instant = false;
 import { notFound } from "next/navigation";
 import { updateAlbum } from "../../../actions";
 
