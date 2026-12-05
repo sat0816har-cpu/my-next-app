@@ -19,6 +19,13 @@ export default function Home() {
           <a href="/albums/new" className="home-button home-button-outline">
             アルバムを登録する
           </a>
+
+          <a
+            href="https://sukitsuna.com/"
+            className="home-button home-button-outline"
+          >
+            ← すきつなに戻る
+          </a>
         </div>
       </section>
     </main>
