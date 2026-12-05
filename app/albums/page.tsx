@@ -1,5 +1,7 @@
 import prisma from "../lib/prisma";
 
+export const instant = false;
+
 export default async function AlbumsPage() {
   const albums = await prisma.album.findMany({
     orderBy: {
